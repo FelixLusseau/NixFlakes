@@ -45,7 +45,7 @@ in
         fd # replacement for find
         figlet
         fzf
-        glances # system monitoring
+        # glances # system monitoring
         glow # markdown previewer in terminal
         doxx # Word reader in terminal
         htop
