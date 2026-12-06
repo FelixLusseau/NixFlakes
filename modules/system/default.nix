@@ -153,6 +153,13 @@ in
               driver = "dir";
               name = "default";
             }
+            {
+              config = {
+                source = "/data/incus/storage-pools/wdc";
+              };
+              driver = "dir";
+              name = "wdc";
+            }
           ];
         };
       };

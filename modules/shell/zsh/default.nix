@@ -64,6 +64,7 @@ in
         tldr
         tree
         w3m # Display image in terminal
+        witr
         xan # CSV viewer in terminal
         yazi # terminal file manager
         zellij # tmux alternative
