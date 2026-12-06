@@ -47,13 +47,13 @@ let
 in
 stdenv.mkDerivation (finalAttrs: {
   pname = "kdrive";
-  version = "3.8.7";
+  version = "4.0.4";
 
   src = fetchFromGitHub {
     owner = "Infomaniak";
     repo = "desktop-kDrive";
     tag = "${finalAttrs.version}";
-    hash = "sha256-DbVrq/7V03OcQGnohlGpbDlTyaiS73+xKnpXvvz9Nrs=";
+    hash = "sha256-5FqR1zIsBSH9uxFFli7beftdDffcC5eNGmzlt2VeO9A=";
     fetchSubmodules = true;
   };
 
