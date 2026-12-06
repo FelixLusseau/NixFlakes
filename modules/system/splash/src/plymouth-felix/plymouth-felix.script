@@ -250,7 +250,7 @@ glowing_sprite = Sprite();
 
 # set image position
 glowing_sprite.SetX(Window.GetX() + (Window.GetWidth() / 2 - glowing_image[0].GetWidth() / 2)); # Place images in the center
-glowing_sprite.SetY(ProportionalY(300)); #(Window.GetY() + (Window.GetHeight() / 2 - glowing_image[0].GetHeight() / 2));
+glowing_sprite.SetY(ProportionalY(370)); #(Window.GetY() + (Window.GetHeight() / 2 - glowing_image[0].GetHeight() / 2));
 
 progress = 0;
 
