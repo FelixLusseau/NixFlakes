@@ -19,8 +19,8 @@ with types;
         # font-manager
         kdePackages.kate
         kdePackages.kalk
-        spotify
-        # (callPackage ./deezer.nix { electron = electron_42; })
+        # spotify
+        jellyfin-desktop
         # (callPackage ./deezer.nix { })
         deezer-desktop
         nextcloud-client
