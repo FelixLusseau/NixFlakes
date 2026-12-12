@@ -368,6 +368,7 @@ in
             firefox = {
               enable = true;
               configPath = ".config/mozilla/firefox"; # from evaluation warning then do `mv ~/.mozilla/firefox ~/.config/mozilla/firefox`
+              languagePacks = [ "fr" ];
             };
             alacritty = {
               enable = true;
