@@ -47,6 +47,7 @@ with types;
       programs = {
         kdeconnect.enable = true;
         partition-manager.enable = true;
+        kde-pim.enable = false;
       };
 
       services.displayManager.sddm = {
